@@ -116,6 +116,24 @@ The app uses local persistence to:
 * support quick project reopening
 
 ---
+#Images
+
+<img width="362" height="797" alt="image" src="https://github.com/user-attachments/assets/994cd14d-195d-4680-af63-b79255ef2b2a" />
+
+<img width="352" height="799" alt="image" src="https://github.com/user-attachments/assets/de459f33-1704-4f02-bff2-8bb63ac9cffb" />
+
+<img width="355" height="782" alt="image" src="https://github.com/user-attachments/assets/7387ed24-ebe8-4645-b0d3-a699567882fb" />
+
+<img width="357" height="793" alt="image" src="https://github.com/user-attachments/assets/6486aec3-0d50-4215-9d51-b816bd6840e2" />
+
+<img width="359" height="780" alt="image" src="https://github.com/user-attachments/assets/f30ad321-ce21-4e6c-a5b8-8d8505ed81b8" />
+
+<img width="343" height="802" alt="image" src="https://github.com/user-attachments/assets/5445ff67-3ab7-4435-bb1d-5ca294fdf33a" />
+
+
+
+
+
 
 # Real-World Use Cases
 
